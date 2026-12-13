@@ -1,0 +1,17 @@
+{
+  "letter.zip": {
+    "url": "https://archive.ics.uci.edu/static/public/59/letter+recognition.zip",
+    "sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+    "bytes": 387167
+  },
+  "bean.zip": {
+    "url": "https://archive.ics.uci.edu/static/public/602/dry+bean+dataset.zip",
+    "sha256": "0a64eff5be87f48c3dbbfc0a12a56c5d5b5167ef8e61cd45d69b3e7c7130c06f",
+    "bytes": 4738776
+  },
+  "vehicle.zip": {
+    "url": "https://archive.ics.uci.edu/static/public/149/statlog+vehicle+silhouettes.zip",
+    "sha256": "66ca807d5be5e3403cf035a579e85113880c3019d6cde825670deff05a4a71e0",
+    "bytes": 26406
+  }
+}

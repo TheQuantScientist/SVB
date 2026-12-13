@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+*.npz
+*.npy
+/data/
+/tensor_trace/results/
+/tensor_trace/data/*
+!/tensor_trace/data/manifest.json
+!/tensor_trace/data/final/
+/tensor_trace/data/final/*
+!/tensor_trace/data/final/manifest.json

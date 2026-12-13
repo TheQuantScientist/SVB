@@ -1,0 +1,12 @@
+{
+  "steel.zip": {
+    "url": "https://archive.ics.uci.edu/static/public/198/steel+plates+faults.zip",
+    "sha256": "cb8eb9859198b63f053e443513036b401746fa517ef58bd17c846c6741c93919",
+    "bytes": 100890
+  },
+  "landsat.zip": {
+    "url": "https://archive.ics.uci.edu/static/public/146/statlog+landsat+satellite.zip",
+    "sha256": "7c54e0e11c872a1b0b647da370d596dcb06746159cce4121d92ccd70b7d7ce3c",
+    "bytes": 103388
+  }
+}
